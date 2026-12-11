@@ -23,7 +23,7 @@
 - **Production Audit (`npm audit --omit=dev`):** 0 vulnerabilities.
 - **Manual Browser QA (against `vite preview`):** 10/10 interactive workflow checks passed (`1440px` & `375px`, Trust modal, Dark/Light mode, all 4 text samples, all 3 masking modes, custom keyword/regex, Mapping Drawer exclusion, Restore round-trip, Sample CRM CSV rules & downloads, Clear Session, 0 console errors/warnings, 0 external network requests).
 - **Standalone CLI Playwright E2E (`npm run test:e2e`):** Skipped in automated CLI run after hanging past 60s during worker/browser launch in the sandbox.
-- **GitHub Repository:** `https://github.com/tanvirsami11/maskbridge` (private, `main` branch pushed).
+- **GitHub Repository:** `https://github.com/tanvirsami11/maskbridge` (public, MIT License, `main` branch pushed; local marketing drafts/logs `LAUNCH_POSTS.md` and `METRICS_LOG.md` gitignored).
 - **Cloudflare Pages Deployment & Web Analytics:**
   - **Live URL:** `https://maskbridge.pages.dev`
   - **Latest Deployment:** `f7e208d5-33c5-4664-9083-7f37a7a6fc1b` (`https://f7e208d5.maskbridge.pages.dev`, `environment: production`, `latest_stage.status: success`, commit `148e5a63f846d2e810ab16f7999f1dd06424de83`)

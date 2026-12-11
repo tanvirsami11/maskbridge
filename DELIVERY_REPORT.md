@@ -5,7 +5,7 @@
 - **Type Checking (`npm run typecheck`) & Production Build (`npm run build`):** Passed with 0 errors (`dist/`).
 - **Production Dependency Audit (`npm audit --omit=dev`):** 0 vulnerabilities reported.
 - **Interactive Browser QA (against local preview `http://127.0.0.1:4173/`):** 10/10 checklist items passed with 0 console errors/warnings and 0 external requests.
-- **GitHub Repository Push:** Private repo `https://github.com/tanvirsami11/maskbridge` created and `main` pushed.
+- **GitHub Repository Push:** Public MIT-licensed repo `https://github.com/tanvirsami11/maskbridge` created and `main` pushed (local marketing files `LAUNCH_POSTS.md` and `METRICS_LOG.md` kept gitignored).
 - **Cloudflare Pages Deployment & Web Analytics:**
   - Deployed `dist/` + updated `public/_headers` to `https://maskbridge.pages.dev/` (`deployment ID: f7e208d5-33c5-4664-9083-7f37a7a6fc1b`, `latest_stage.status: success`).
   - Enabled Cloudflare Web Analytics on `maskbridge` (`web_analytics_tag: 6b2e36d5f43b46508d9dd320aa93469d`); updated CSP (`script-src 'self' https://static.cloudflareinsights.com`, `connect-src 'self' https://cloudflareinsights.com`).
