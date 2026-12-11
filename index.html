@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MaskBridge — Local AI Prompt, Code Log &amp; CSV Anonymizer</title>
+    <meta
+      name="description"
+      content="Anonymize emails, API keys, IBANs, credit cards, IPs, and CSV columns locally in your browser before pasting into AI assistants—then restore real values with one click."
+    />
+    <meta name="robots" content="__ROBOTS_META__" />
+    <!-- __GSC_META__ -->
+    <link rel="canonical" href="__CANONICAL_URL__/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#3157D5" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="MaskBridge" />
+    <meta property="og:title" content="MaskBridge — Local AI Prompt, Code Log &amp; CSV Anonymizer" />
+    <meta
+      property="og:description"
+      content="Privacy-first, 100% browser-local AI prompt, server log, and CSV anonymizer with reversible Mask &amp; Restore."
+    />
+    <meta property="og:url" content="__CANONICAL_URL__/" />
+
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="MaskBridge — Local AI Prompt, Code Log &amp; CSV Anonymizer" />
+    <meta
+      name="twitter:description"
+      content="Mask sensitive PII, secrets, IBANs, and CSV columns locally in browser memory, then restore AI replies cleanly."
+    />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "SoftwareApplication",
+            "name": "MaskBridge",
+            "applicationCategory": "DeveloperApplication",
+            "operatingSystem": "Web",
+            "url": "__CANONICAL_URL__/",
+            "description": "100% client-side AI prompt, code log, and CSV anonymizer with reversible Mask & Restore functionality.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "featureList": [
+              "Local regex and checksum PII detection (Luhn credit card and mod-97 IBAN validation)",
+              "Reversible Tokens, Synthetic Aliases, and Hard Redaction modes",
+              "One-click response restoration and JSON mapping dictionary export/import",
+              "Client-side CSV parsing and per-column anonymization rules"
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Does MaskBridge upload my prompts, logs, or CSV files to any server?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. All pattern detection, checksum validation, masking, CSV parsing, and response restoration run strictly inside your browser tab memory. You can verify this by checking the Network tab in your browser's Developer Tools—no payload data is transmitted when masking or restoring. Note: if static hosting analytics are enabled on the live host, only aggregate page-load metrics are measured, never your text or files."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How does reversible Mask & Restore work safely?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "MaskBridge scans your text or CSV locally and replaces each unique sensitive value with a deterministic token such as [EMAIL_1] or a synthetic alias such as user1@example.com while holding the mapping dictionary in browser memory. After an AI assistant replies using those placeholders, paste the response into the Restore tab to swap your original values back in."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I save and reuse my mapping dictionary later?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. You can export the active mapping dictionary as a local .json key file from either the Mapping Drawer, CSV Anonymizer, or Restore tab, and re-import it later. Remember that the exported .json file contains your original sensitive values, so store it securely and never share it with third parties or AI services."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Are there limits on CSV size or file encoding?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "MaskBridge handles CSV, TSV, and semicolon-delimited files locally. Datasets with 500 or more rows are automatically processed in a background Web Worker so the interface remains responsive. For safety, MaskBridge inspects leading file bytes and rejects binary formats such as Excel .xlsx workbooks or UTF-16 files rather than silently corrupting characters."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does automated detection guarantee 100% PII removal?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No automated client-side detector is infallible. MaskBridge uses strict validators like Luhn checksums for credit cards and mod-97 checks for IBANs along with configurable pattern rules as an engineering aid, but custom formats, unstructured names, or ambiguous numbers can still slip through. Always review the masked preview and active mapping table before pasting content into external tools."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

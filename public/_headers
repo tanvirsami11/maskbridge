@@ -1,0 +1,12 @@
+# Cloudflare Pages security headers for MaskBridge
+# Optional monetization/analytics CSP note:
+# To enable Google AdSense or Carbon Ads (along with VITE_ENABLE_ADS=true),
+# append the provider script, frame, image, and connect domains to Content-Security-Policy below.
+# If enabling Cloudflare Web Analytics, allow https://static.cloudflareinsights.com in script-src
+# and https://cloudflareinsights.com in connect-src.
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; worker-src 'self' blob:; frame-ancestors 'none'; base-uri 'self'; form-action 'self'
