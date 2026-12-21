@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { AdSlot } from './components/AdSlot';
 import { AppFooter } from './components/AppFooter';
 import { CsvAnonymizerTab } from './components/CsvAnonymizerTab';
+import { ExtensionProSection } from './components/ExtensionProSection';
 import { MappingDrawer } from './components/MappingDrawer';
 import { PrivacyVerifyModal } from './components/PrivacyVerifyModal';
 import { RestoreTab } from './components/RestoreTab';
@@ -297,6 +298,8 @@ export function App() {
         )}
 
         <AdSlot id="footer-banner" />
+
+        <ExtensionProSection />
 
         <SeoContent />
       </main>

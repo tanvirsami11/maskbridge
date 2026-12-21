@@ -1,4 +1,13 @@
 import { ShieldCheck } from 'lucide-react';
+import { EDGE_EXTENSION_URL } from './ExtensionProSection';
+
+const FOOTER_LINKS = [
+  { href: '/anonymize-csv-for-chatgpt.html', label: 'Anonymize CSV for ChatGPT' },
+  { href: '/mask-api-keys-before-chatgpt.html', label: 'Mask API keys' },
+  { href: '/redact-pii-from-logs.html', label: 'Redact PII from logs' },
+  { href: '/privacy.html', label: 'Privacy' },
+  { href: '/terms.html', label: 'Terms' },
+];
 
 export function AppFooter() {
   return (
@@ -15,6 +24,24 @@ export function AppFooter() {
           Independent utility. Not affiliated with OpenAI, Anthropic, Google, AWS, Stripe, or GitHub.
         </p>
       </div>
+      <nav
+        aria-label="Guides and legal"
+        className="mx-auto flex max-w-[1180px] flex-wrap gap-x-5 gap-y-2 border-t border-line px-4 py-4 text-xs md:px-6"
+      >
+        {FOOTER_LINKS.map((link) => (
+          <a key={link.href} href={link.href} className="font-medium text-brand hover:underline">
+            {link.label}
+          </a>
+        ))}
+        <a
+          href={EDGE_EXTENSION_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="font-medium text-brand hover:underline"
+        >
+          Edge extension
+        </a>
+      </nav>
     </footer>
   );
 }

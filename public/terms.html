@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Terms — MaskBridge</title>
+<meta name="description" content="Terms for the free MaskBridge web tool (MIT-licensed) and optional Edge extension Pro license, including detection limitations and your responsibility to review output." />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://maskbridge.pages.dev/terms.html" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<meta name="theme-color" content="#3157D5" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="MaskBridge" />
+<meta property="og:title" content="Terms — MaskBridge" />
+<meta property="og:description" content="Terms for the free MaskBridge web tool (MIT-licensed) and optional Edge extension Pro license, including detection limitations and your responsibility to review output." />
+<meta property="og:url" content="https://maskbridge.pages.dev/terms.html" />
+<meta property="og:image" content="https://maskbridge.pages.dev/og-image.svg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Terms — MaskBridge" />
+<meta name="twitter:description" content="Terms for the free MaskBridge web tool (MIT-licensed) and optional Edge extension Pro license, including detection limitations and your responsibility to review output." />
+<meta name="twitter:image" content="https://maskbridge.pages.dev/og-image.svg" />
+<style>
+:root{color-scheme:light;--bg:#F5F7FB;--surface:#fff;--ink:#172033;--secondary:#64748B;--line:#E2E8F0;--brand:#3157D5;--brand-hover:#2647B9;--subtle:#EEF2FF;--warn-bg:#FFFBEB;--warn-ink:#B45309;--warn-line:#FDE68A}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.65}
+a{color:var(--brand)}a:focus-visible{outline:2px solid #A5B4FC;outline-offset:2px}
+header{background:var(--surface);border-bottom:1px solid var(--line)}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+.nav{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding:14px 0}
+.logo{font-weight:800;color:var(--ink);text-decoration:none;font-size:18px}.logo span{color:var(--brand)}
+nav a{margin-left:16px;font-size:14px;text-decoration:none}nav a:hover{text-decoration:underline}
+main{padding:40px 0 56px}h1{font-size:32px;line-height:1.2;letter-spacing:-.02em;margin:0 0 14px}
+h2{font-size:21px;margin:32px 0 8px}h3{font-size:16px;margin:20px 0 6px}
+.lede{font-size:17px;color:var(--secondary);margin:0 0 24px}p,li{font-size:15px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px;margin:22px 0}
+.cta{display:inline-block;background:var(--brand);color:#fff;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:9px;margin:6px 10px 6px 0}
+.cta:hover{background:var(--brand-hover)}.cta.secondary{background:var(--subtle);color:var(--brand)}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;background:var(--subtle);padding:1px 6px;border-radius:6px;font-size:.92em}
+pre{background:#0B1120;color:#E2E8F0;border-radius:12px;padding:16px;overflow-x:auto;font-size:13px;line-height:1.55}
+pre code{background:none;color:inherit;padding:0}
+.note{background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);border-radius:12px;padding:14px 16px;font-size:14px}
+footer{border-top:1px solid var(--line);background:var(--surface);padding:22px 0;font-size:13px;color:var(--secondary)}
+footer a{margin-right:14px}
+@media(max-width:560px){h1{font-size:26px}nav a{margin:0 12px 0 0}}
+</style>
+
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="/">Mask<span>Bridge</span></a>
+<nav aria-label="Guides">
+<a href="/anonymize-csv-for-chatgpt.html">CSV anonymizer</a>
+<a href="/mask-api-keys-before-chatgpt.html">Mask API keys</a>
+<a href="/redact-pii-from-logs.html">Redact logs</a>
+<a href="https://microsoftedge.microsoft.com/addons/detail/ogpjcminecjhakcghnfngokockaclgak" rel="noopener">Edge extension</a>
+</nav></div></header>
+<main><div class="wrap">
+
+<h1>Terms</h1>
+<p class="lede">Plain-language terms for using MaskBridge.</p>
+<h2>The web tool</h2>
+<p>The MaskBridge web tool is provided free of charge. Its source code is released under the MIT License; the license text in the repository governs use of the code. The hosted tool is provided “as is”, without warranties of any kind.</p>
+<h2>Your responsibility</h2>
+<ul>
+<li>Automated detection can miss sensitive values and can flag harmless ones. You are responsible for reviewing masked output before sharing it with any third party or AI service.</li>
+<li>MaskBridge does not guarantee PII removal, regulatory compliance, or that masked output is safe to disclose.</li>
+<li>If you have already shared a real secret, rotate it. Masking cannot un-share information.</li>
+<li>Exported mapping files contain original values; keeping them secure is your responsibility.</li>
+</ul>
+<h2>Extension and Pro</h2>
+<p>The optional Edge extension offers free core masking. Pro, where offered, is a $9.99 one-time license as described in the extension listing, covering features such as custom company/client redaction words, unlimited prompts, and full .md exports. Store and payment terms of the platform you purchase through also apply.</p>
+<h2>Affiliation</h2>
+<p>MaskBridge is an independent utility, not affiliated with or endorsed by OpenAI, Anthropic, Google, Microsoft, AWS, Stripe, or GitHub. Product names belong to their owners.</p>
+<h2>Contact</h2>
+<p>Questions: open an issue on the <a href="https://github.com/tanvirsami11/maskbridge/issues" rel="noopener">MaskBridge GitHub repository</a>. Do not include real secrets or personal data.</p>
+
+<div class="card">
+<h2 style="margin-top:0">Try it in your browser</h2>
+<p>Core masking is free and runs locally in your browser tab — your text and files are not uploaded. The optional Edge extension adds in-chat masking, and Pro is a $9.99 one-time license for custom company/client redaction words, unlimited prompts, and full .md exports.</p>
+<a class="cta" href="/">Open the free MaskBridge tool</a>
+<a class="cta secondary" href="https://microsoftedge.microsoft.com/addons/detail/ogpjcminecjhakcghnfngokockaclgak" rel="noopener">Get the Edge extension</a>
+</div>
+<p class="note"><strong>Honest limitation:</strong> automated detection is an engineering aid, not a guarantee of complete PII removal or legal compliance. Custom formats and unstructured names can slip through — always review the masked preview before sharing.</p>
+</div></main>
+<footer><div class="wrap">
+<a href="/">MaskBridge tool</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a>
+<span>Independent utility. Not affiliated with OpenAI, Anthropic, Google, or Microsoft.</span>
+</div></footer>
+</body>
+</html>

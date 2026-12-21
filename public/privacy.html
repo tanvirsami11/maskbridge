@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Privacy — MaskBridge</title>
+<meta name="description" content="MaskBridge runs locally in your browser: prompts, logs, CSVs and mapping dictionaries are not uploaded or stored. Only aggregate page-load analytics may be measured." />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://maskbridge.pages.dev/privacy.html" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<meta name="theme-color" content="#3157D5" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="MaskBridge" />
+<meta property="og:title" content="Privacy — MaskBridge" />
+<meta property="og:description" content="MaskBridge runs locally in your browser: prompts, logs, CSVs and mapping dictionaries are not uploaded or stored. Only aggregate page-load analytics may be measured." />
+<meta property="og:url" content="https://maskbridge.pages.dev/privacy.html" />
+<meta property="og:image" content="https://maskbridge.pages.dev/og-image.svg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Privacy — MaskBridge" />
+<meta name="twitter:description" content="MaskBridge runs locally in your browser: prompts, logs, CSVs and mapping dictionaries are not uploaded or stored. Only aggregate page-load analytics may be measured." />
+<meta name="twitter:image" content="https://maskbridge.pages.dev/og-image.svg" />
+<style>
+:root{color-scheme:light;--bg:#F5F7FB;--surface:#fff;--ink:#172033;--secondary:#64748B;--line:#E2E8F0;--brand:#3157D5;--brand-hover:#2647B9;--subtle:#EEF2FF;--warn-bg:#FFFBEB;--warn-ink:#B45309;--warn-line:#FDE68A}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.65}
+a{color:var(--brand)}a:focus-visible{outline:2px solid #A5B4FC;outline-offset:2px}
+header{background:var(--surface);border-bottom:1px solid var(--line)}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+.nav{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding:14px 0}
+.logo{font-weight:800;color:var(--ink);text-decoration:none;font-size:18px}.logo span{color:var(--brand)}
+nav a{margin-left:16px;font-size:14px;text-decoration:none}nav a:hover{text-decoration:underline}
+main{padding:40px 0 56px}h1{font-size:32px;line-height:1.2;letter-spacing:-.02em;margin:0 0 14px}
+h2{font-size:21px;margin:32px 0 8px}h3{font-size:16px;margin:20px 0 6px}
+.lede{font-size:17px;color:var(--secondary);margin:0 0 24px}p,li{font-size:15px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px;margin:22px 0}
+.cta{display:inline-block;background:var(--brand);color:#fff;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:9px;margin:6px 10px 6px 0}
+.cta:hover{background:var(--brand-hover)}.cta.secondary{background:var(--subtle);color:var(--brand)}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;background:var(--subtle);padding:1px 6px;border-radius:6px;font-size:.92em}
+pre{background:#0B1120;color:#E2E8F0;border-radius:12px;padding:16px;overflow-x:auto;font-size:13px;line-height:1.55}
+pre code{background:none;color:inherit;padding:0}
+.note{background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);border-radius:12px;padding:14px 16px;font-size:14px}
+footer{border-top:1px solid var(--line);background:var(--surface);padding:22px 0;font-size:13px;color:var(--secondary)}
+footer a{margin-right:14px}
+@media(max-width:560px){h1{font-size:26px}nav a{margin:0 12px 0 0}}
+</style>
+
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="/">Mask<span>Bridge</span></a>
+<nav aria-label="Guides">
+<a href="/anonymize-csv-for-chatgpt.html">CSV anonymizer</a>
+<a href="/mask-api-keys-before-chatgpt.html">Mask API keys</a>
+<a href="/redact-pii-from-logs.html">Redact logs</a>
+<a href="https://microsoftedge.microsoft.com/addons/detail/ogpjcminecjhakcghnfngokockaclgak" rel="noopener">Edge extension</a>
+</nav></div></header>
+<main><div class="wrap">
+
+<h1>Privacy</h1>
+<p class="lede">MaskBridge is built so your sensitive text never has to leave your device.</p>
+<h2>What stays on your device</h2>
+<ul>
+<li>Prompts, logs, .env snippets and CSV/TSV files you paste or drop into the tool are processed in your browser tab's memory.</li>
+<li>Mapping dictionaries (the link between placeholders and original values) live in tab memory. They are not uploaded and are not written to <code>localStorage</code> or <code>sessionStorage</code>.</li>
+<li>If you export a mapping .json file, it is created locally and contains your original values — store it securely and never share it with AI services or third parties.</li>
+</ul>
+<h2>What may be measured</h2>
+<p>The live site may use privacy-respecting aggregate analytics (such as Cloudflare Web Analytics) to count page loads and performance. This measures visits, not your text, files, or mappings. No account is required to use the web tool.</p>
+<h2>Browser extension</h2>
+<p>The optional Edge extension masks content locally in the browser. Its store listing describes its permissions; review them before installing, as with any extension.</p>
+<h2>Limitations</h2>
+<p>Automated detection is an engineering aid and does not guarantee complete PII removal or legal compliance. Always review masked output before sharing it. MaskBridge is an independent utility and is not affiliated with OpenAI, Anthropic, Google, or Microsoft.</p>
+<h2>Contact</h2>
+<p>Questions or privacy concerns: open an issue on the <a href="https://github.com/tanvirsami11/maskbridge/issues" rel="noopener">MaskBridge GitHub repository</a>. Please do not include real secrets or personal data in an issue.</p>
+
+<div class="card">
+<h2 style="margin-top:0">Try it in your browser</h2>
+<p>Core masking is free and runs locally in your browser tab — your text and files are not uploaded. The optional Edge extension adds in-chat masking, and Pro is a $9.99 one-time license for custom company/client redaction words, unlimited prompts, and full .md exports.</p>
+<a class="cta" href="/">Open the free MaskBridge tool</a>
+<a class="cta secondary" href="https://microsoftedge.microsoft.com/addons/detail/ogpjcminecjhakcghnfngokockaclgak" rel="noopener">Get the Edge extension</a>
+</div>
+<p class="note"><strong>Honest limitation:</strong> automated detection is an engineering aid, not a guarantee of complete PII removal or legal compliance. Custom formats and unstructured names can slip through — always review the masked preview before sharing.</p>
+</div></main>
+<footer><div class="wrap">
+<a href="/">MaskBridge tool</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a>
+<span>Independent utility. Not affiliated with OpenAI, Anthropic, Google, or Microsoft.</span>
+</div></footer>
+</body>
+</html>

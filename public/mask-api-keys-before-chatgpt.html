@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mask API Keys Before ChatGPT — Scrub Secrets From Prompts | MaskBridge</title>
+<meta name="description" content="Remove OpenAI, AWS, GitHub, Stripe and other API keys, JWTs and passwords from prompts and logs locally before pasting into ChatGPT, Claude or Gemini." />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://maskbridge.pages.dev/mask-api-keys-before-chatgpt.html" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<meta name="theme-color" content="#3157D5" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="MaskBridge" />
+<meta property="og:title" content="Mask API Keys Before ChatGPT — Scrub Secrets From Prompts | MaskBridge" />
+<meta property="og:description" content="Remove OpenAI, AWS, GitHub, Stripe and other API keys, JWTs and passwords from prompts and logs locally before pasting into ChatGPT, Claude or Gemini." />
+<meta property="og:url" content="https://maskbridge.pages.dev/mask-api-keys-before-chatgpt.html" />
+<meta property="og:image" content="https://maskbridge.pages.dev/og-image.svg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Mask API Keys Before ChatGPT — Scrub Secrets From Prompts | MaskBridge" />
+<meta name="twitter:description" content="Remove OpenAI, AWS, GitHub, Stripe and other API keys, JWTs and passwords from prompts and logs locally before pasting into ChatGPT, Claude or Gemini." />
+<meta name="twitter:image" content="https://maskbridge.pages.dev/og-image.svg" />
+<style>
+:root{color-scheme:light;--bg:#F5F7FB;--surface:#fff;--ink:#172033;--secondary:#64748B;--line:#E2E8F0;--brand:#3157D5;--brand-hover:#2647B9;--subtle:#EEF2FF;--warn-bg:#FFFBEB;--warn-ink:#B45309;--warn-line:#FDE68A}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.65}
+a{color:var(--brand)}a:focus-visible{outline:2px solid #A5B4FC;outline-offset:2px}
+header{background:var(--surface);border-bottom:1px solid var(--line)}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+.nav{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding:14px 0}
+.logo{font-weight:800;color:var(--ink);text-decoration:none;font-size:18px}.logo span{color:var(--brand)}
+nav a{margin-left:16px;font-size:14px;text-decoration:none}nav a:hover{text-decoration:underline}
+main{padding:40px 0 56px}h1{font-size:32px;line-height:1.2;letter-spacing:-.02em;margin:0 0 14px}
+h2{font-size:21px;margin:32px 0 8px}h3{font-size:16px;margin:20px 0 6px}
+.lede{font-size:17px;color:var(--secondary);margin:0 0 24px}p,li{font-size:15px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px;margin:22px 0}
+.cta{display:inline-block;background:var(--brand);color:#fff;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:9px;margin:6px 10px 6px 0}
+.cta:hover{background:var(--brand-hover)}.cta.secondary{background:var(--subtle);color:var(--brand)}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;background:var(--subtle);padding:1px 6px;border-radius:6px;font-size:.92em}
+pre{background:#0B1120;color:#E2E8F0;border-radius:12px;padding:16px;overflow-x:auto;font-size:13px;line-height:1.55}
+pre code{background:none;color:inherit;padding:0}
+.note{background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);border-radius:12px;padding:14px 16px;font-size:14px}
+footer{border-top:1px solid var(--line);background:var(--surface);padding:22px 0;font-size:13px;color:var(--secondary)}
+footer a{margin-right:14px}
+@media(max-width:560px){h1{font-size:26px}nav a{margin:0 12px 0 0}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does MaskBridge upload my API keys?", "acceptedAnswer": {"@type": "Answer", "text": "No. Detection and masking run locally in your browser; your text is not uploaded or stored."}}, {"@type": "Question", "name": "What if I already pasted a real key into an AI chat?", "acceptedAnswer": {"@type": "Answer", "text": "Treat it as exposed and rotate the key. Masking protects you before sharing, it cannot un-share a secret."}}, {"@type": "Question", "name": "Are all secret formats detected?", "acceptedAnswer": {"@type": "Answer", "text": "Common provider formats are detected, but custom formats can slip through. Always review the masked preview before sharing."}}]}</script>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="/">Mask<span>Bridge</span></a>
+<nav aria-label="Guides">
+<a href="/anonymize-csv-for-chatgpt.html">CSV anonymizer</a>
+<a href="/mask-api-keys-before-chatgpt.html">Mask API keys</a>
+<a href="/redact-pii-from-logs.html">Redact logs</a>
+<a href="https://microsoftedge.microsoft.com/addons/detail/ogpjcminecjhakcghnfngokockaclgak" rel="noopener">Edge extension</a>
+</nav></div></header>
+<main><div class="wrap">
+
+<h1>Mask API keys before pasting into ChatGPT</h1>
+<p class="lede">Debugging with an AI usually means pasting the exact log line that contains your secret. MaskBridge replaces detected keys with placeholders like <code>[SECRET_1]</code> locally, so you can ask for help without handing over credentials — then restore real values in the suggested fix.</p>
+<h2>What gets masked</h2>
+<ul>
+<li>OpenAI-style <code>sk-…</code> keys, AWS access keys (<code>AKIA…</code>), GitHub tokens (<code>ghp_…</code>, <code>github_pat_…</code>), Stripe, Slack and Google API keys</li>
+<li>JWTs and <code>Bearer …</code> authorization values</li>
+<li><code>password=…</code>, <code>secret=…</code> and similar key=value assignments in .env-style snippets</li>
+<li>Plus emails, IPs, IBANs, cards and IDs in the same text</li>
+</ul>
+<h2>Example</h2>
+<pre><code>Before:  STRIPE_KEY=sk_live_…  user=alice@northstar.example  ip=192.0.2.11
+After:   STRIPE_KEY=[SECRET_1]  user=[EMAIL_1]  ip=[IP_1]</code></pre>
+<h2>Workflow</h2>
+<ol>
+<li>Paste the prompt, stack trace or .env snippet into MaskBridge.</li>
+<li>Review the highlighted preview; exclude any false positives.</li>
+<li>Copy the masked text into ChatGPT, Claude or Gemini.</li>
+<li>Paste the reply into Restore to put real values back into config patches or commands.</li>
+</ol>
+<p>Everything runs in your browser tab. Nothing is uploaded, and mappings are not written to browser storage. If a real key has already been pasted into a third-party tool, treat it as exposed and rotate it — masking only protects you before you share.</p>
+<h2>Questions</h2>
+<h3>Which key formats are detected?</h3>
+<p>Common provider prefixes and shapes listed above, plus generic secret assignments. Unusual or custom token formats may not match, so review the preview and add custom keywords or regex for your own formats in the web tool.</p>
+<h3>Does this replace secret scanning in CI?</h3>
+<p>No. It is a last-mile aid before sharing text with AI tools, not a substitute for pre-commit scanners, vaults, or least-privilege keys.</p>
+
+<div class="card">
+<h2 style="margin-top:0">Try it in your browser</h2>
+<p>Core masking is free and runs locally in your browser tab — your text and files are not uploaded. The optional Edge extension adds in-chat masking, and Pro is a $9.99 one-time license for custom company/client redaction words, unlimited prompts, and full .md exports.</p>
+<a class="cta" href="/">Open the free MaskBridge tool</a>
+<a class="cta secondary" href="https://microsoftedge.microsoft.com/addons/detail/ogpjcminecjhakcghnfngokockaclgak" rel="noopener">Get the Edge extension</a>
+</div>
+<p class="note"><strong>Honest limitation:</strong> automated detection is an engineering aid, not a guarantee of complete PII removal or legal compliance. Custom formats and unstructured names can slip through — always review the masked preview before sharing.</p>
+</div></main>
+<footer><div class="wrap">
+<a href="/">MaskBridge tool</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a>
+<span>Independent utility. Not affiliated with OpenAI, Anthropic, Google, or Microsoft.</span>
+</div></footer>
+</body>
+</html>
