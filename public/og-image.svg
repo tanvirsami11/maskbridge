@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="MaskBridge — mask sensitive data before pasting into AI">
   <rect width="1200" height="630" fill="#0A1F1C"/>
-  <rect x="0" y="0" width="1200" height="14" fill="#0B5A52"/>
+  <rect x="0" y="0" width="1200" height="14" fill="#0E7C6B"/>
   <g transform="translate(90,84)">
-    <rect width="104" height="104" rx="26" fill="#0B5A52"/>
+    <rect width="104" height="104" rx="26" fill="#0E7C6B"/>
     <path d="M29 38.5C29 33.6 33 29.5 38 29.5H66C71 29.5 75 33.6 75 38.5V50C75 63.5 64.8 74.5 52 74.5C39.2 74.5 29 63.5 29 50V38.5Z" fill="#FFFFFF" fill-opacity="0.16" stroke="#FFFFFF" stroke-width="4.5"/>
     <path d="M39 51.5C43 45 61 45 65 51.5" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" fill="none"/>
     <circle cx="43" cy="41" r="3.6" fill="#A7F3D0"/>
@@ -25,6 +25,6 @@
 </svg>
 
 /* Brand System 2026-12-24: identical teal/mint tokens, UX polish */
-::selection{background:#DFF3EC;color:#08443E}
-:focus-visible{outline:2px solid #5FB8A6;outline-offset:2px}
+::selection{background:#CFF3E6;color:#0A5F53}
+:focus-visible{outline:2px solid #2FBF9B;outline-offset:2px}
 @media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
