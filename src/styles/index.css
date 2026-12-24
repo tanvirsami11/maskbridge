@@ -2,18 +2,18 @@
 
 :root {
   color-scheme: light;
-  --bg-page: #F5F7FB;
+  --bg-page: #F3F8F5;
   --surface-primary: #FFFFFF;
-  --surface-secondary: #F8FAFC;
-  --text-primary: #172033;
-  --text-secondary: #64748B;
-  --text-muted: #94A3B8;
-  --border-default: #E2E8F0;
-  --border-strong: #CBD5E1;
-  --brand-primary: #3157D5;
-  --brand-hover: #2647B9;
-  --brand-subtle: #EEF2FF;
-  --focus-ring: #A5B4FC;
+  --surface-secondary: #EDF5F1;
+  --text-primary: #10201D;
+  --text-secondary: #5A6E68;
+  --text-muted: #8AA39B;
+  --border-default: #DCE8E3;
+  --border-strong: #BFD5CD;
+  --brand-primary: #0B5A52;
+  --brand-hover: #08443E;
+  --brand-subtle: #DFF3EC;
+  --focus-ring: #5FB8A6;
 
   --success-text: #0F766E;
   --success-bg: #ECFDF5;
@@ -27,28 +27,28 @@
   --danger-bg: #FEF3F2;
   --danger-border: #FECDCA;
 
-  --neutral-text: #475569;
-  --neutral-bg: #F1F5F9;
+  --neutral-text: #43554F;
+  --neutral-bg: #EAF2EE;
 
-  --radius-card: 14px;
-  --radius-control: 9px;
-  --radius-badge: 6px;
+  --radius-card: 18px;
+  --radius-control: 12px;
+  --radius-badge: 8px;
 }
 
 .dark {
   color-scheme: dark;
-  --bg-page: #0B1120;
-  --surface-primary: #111827;
-  --surface-secondary: #1E293B;
-  --text-primary: #F1F5F9;
-  --text-secondary: #94A3B8;
-  --text-muted: #64748B;
-  --border-default: #1F2937;
-  --border-strong: #334155;
-  --brand-primary: #6366F1;
-  --brand-hover: #818CF8;
+  --bg-page: #0A1F1C;
+  --surface-primary: #102B27;
+  --surface-secondary: #173A34;
+  --text-primary: #EAF2EE;
+  --text-secondary: #8AA39B;
+  --text-muted: #5A6E68;
+  --border-default: #1E453E;
+  --border-strong: #2A5A51;
+  --brand-primary: #2FBFA5;
+  --brand-hover: #5BD6BE;
   --brand-subtle: rgba(99, 102, 241, 0.16);
-  --focus-ring: #818CF8;
+  --focus-ring: #5BD6BE;
 
   --success-text: #5EEAD4;
   --success-bg: rgba(15, 118, 110, 0.22);
@@ -62,8 +62,8 @@
   --danger-bg: rgba(180, 35, 24, 0.25);
   --danger-border: rgba(252, 165, 165, 0.35);
 
-  --neutral-text: #CBD5E1;
-  --neutral-bg: #1E293B;
+  --neutral-text: #BFD5CD;
+  --neutral-bg: #173A34;
 }
 
 @theme inline {
@@ -134,13 +134,13 @@
 }
 
 .badge-indigo {
-  background-color: #EEF2FF;
-  color: #3730A3;
-  border-color: #C7D2FE;
+  background-color: #DFF3EC;
+  color: #08443E;
+  border-color: #BFE6DA;
 }
 .dark .badge-indigo {
   background-color: rgba(99, 102, 241, 0.22);
-  color: #C7D2FE;
+  color: #BFE6DA;
   border-color: rgba(129, 140, 248, 0.4);
 }
 
@@ -211,13 +211,13 @@
 }
 
 .badge-slate {
-  background-color: #F1F5F9;
-  color: #334155;
-  border-color: #CBD5E1;
+  background-color: #EAF2EE;
+  color: #2A5A51;
+  border-color: #BFD5CD;
 }
 .dark .badge-slate {
   background-color: rgba(148, 163, 184, 0.2);
-  color: #E2E8F0;
+  color: #DCE8E3;
   border-color: rgba(148, 163, 184, 0.35);
 }
 
@@ -242,3 +242,8 @@
   color: #F5D0FE;
   border-color: rgba(232, 121, 249, 0.4);
 }
+
+/* Brand System 2026-12-24: identical teal/mint tokens, UX polish */
+::selection{background:#DFF3EC;color:#08443E}
+:focus-visible{outline:2px solid #5FB8A6;outline-offset:2px}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
