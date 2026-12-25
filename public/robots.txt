@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://maskbridge.pages.dev/sitemap.xml
+Sitemap: https://maskbridge.danubeledger.com/sitemap.xml

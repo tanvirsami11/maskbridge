@@ -8,14 +8,14 @@ describe('resolveCanonicalSiteUrl', () => {
         CF_PAGES_URL: 'https://abc123def.maskbridge.pages.dev',
         CF_PAGES_BRANCH: 'main',
       })
-    ).toBe('https://maskbridge.pages.dev');
+    ).toBe('https://maskbridge.danubeledger.com');
 
     expect(
       resolveCanonicalSiteUrl({
         CF_PAGES_URL: 'https://9988aabb.maskbridge.pages.dev/',
         CF_PAGES_BRANCH: 'master',
       })
-    ).toBe('https://maskbridge.pages.dev');
+    ).toBe('https://maskbridge.danubeledger.com');
   });
 
   it('preserves preview URL on non-production branches and flags preview deployment', () => {
@@ -40,7 +40,7 @@ describe('resolveCanonicalSiteUrl', () => {
     expect(
       resolveCanonicalSiteUrl({
         CF_PAGES_BRANCH: 'preview-pr',
-        PRODUCTION_SITE_URL: 'https://maskbridge.pages.dev',
+        PRODUCTION_SITE_URL: 'https://maskbridge.danubeledger.com',
       })
     ).toBe('');
   });

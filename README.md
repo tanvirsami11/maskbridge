@@ -1,6 +1,6 @@
 # MaskBridge
 
-**Live App:** [https://maskbridge.pages.dev/](https://maskbridge.pages.dev/)
+**Live App:** [https://maskbridge.danubeledger.com/](https://maskbridge.danubeledger.com/)
 
 **MaskBridge** is a 100% client-side, privacy-first **AI Prompt, Code Log, and CSV Anonymizer** with reversible **Mask & Restore** functionality. All pattern detection, checksum validation, CSV parsing, masking, and restoration run strictly inside browser memory—with zero server uploads of your text or files and zero `localStorage`/`sessionStorage` persistence.
 
@@ -45,7 +45,7 @@ The core detection, masking, and CSV engine (`src/engine/`) is pure, strictly ty
 ## Verifying Zero Data Uploads
 
 MaskBridge runs 100% client-side in your browser tab memory:
-1. Open [https://maskbridge.pages.dev/](https://maskbridge.pages.dev/) and open Browser DevTools (`F12`) → **Network**.
+1. Open [https://maskbridge.danubeledger.com/](https://maskbridge.danubeledger.com/) and open Browser DevTools (`F12`) → **Network**.
 2. Clear the network log (or switch to **Offline** mode).
 3. Load any sample, paste logs, mask, process a CSV, and restore—**zero requests containing your text, CSV rows, or mapping dictionaries are sent**.
 

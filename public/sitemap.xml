@@ -1,32 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://maskbridge.pages.dev/</loc>
+    <loc>https://maskbridge.danubeledger.com/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://maskbridge.pages.dev/anonymize-csv-for-chatgpt.html</loc>
+    <loc>https://maskbridge.danubeledger.com/anonymize-csv-for-chatgpt.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://maskbridge.pages.dev/mask-api-keys-before-chatgpt.html</loc>
+    <loc>https://maskbridge.danubeledger.com/mask-api-keys-before-chatgpt.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://maskbridge.pages.dev/redact-pii-from-logs.html</loc>
+    <loc>https://maskbridge.danubeledger.com/redact-pii-from-logs.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://maskbridge.pages.dev/privacy.html</loc>
+    <loc>https://maskbridge.danubeledger.com/privacy.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://maskbridge.pages.dev/terms.html</loc>
+    <loc>https://maskbridge.danubeledger.com/terms.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
