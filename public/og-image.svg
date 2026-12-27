@@ -1,30 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="MaskBridge — mask sensitive data before pasting into AI">
-  <rect width="1200" height="630" fill="#0A1F1C"/>
-  <rect x="0" y="0" width="1200" height="14" fill="#0E7C6B"/>
+  <rect width="1200" height="630" fill="#0B3D36"/>
+  <rect x="0" y="0" width="1200" height="14" fill="#2FBF9B"/>
   <g transform="translate(90,84)">
-    <rect width="104" height="104" rx="26" fill="#0E7C6B"/>
+    <rect width="104" height="104" rx="26" fill="#0B3D36"/>
     <path d="M29 38.5C29 33.6 33 29.5 38 29.5H66C71 29.5 75 33.6 75 38.5V50C75 63.5 64.8 74.5 52 74.5C39.2 74.5 29 63.5 29 50V38.5Z" fill="#FFFFFF" fill-opacity="0.16" stroke="#FFFFFF" stroke-width="4.5"/>
     <path d="M39 51.5C43 45 61 45 65 51.5" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" fill="none"/>
-    <circle cx="43" cy="41" r="3.6" fill="#A7F3D0"/>
-    <circle cx="61" cy="41" r="3.6" fill="#A7F3D0"/>
-    <path d="M44 59.5H60" stroke="#A7F3D0" stroke-width="4.5" stroke-linecap="round"/>
+    <circle cx="43" cy="41" r="3.6" fill="#2FBF9B"/>
+    <circle cx="61" cy="41" r="3.6" fill="#2FBF9B"/>
+    <path d="M44 59.5H60" stroke="#2FBF9B" stroke-width="4.5" stroke-linecap="round"/>
   </g>
-  <text x="228" y="152" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="54" font-weight="800" fill="#EAF2EE">MaskBridge</text>
-  <text x="90" y="300" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="58" font-weight="800" fill="#EAF2EE">Mask sensitive data</text>
-  <text x="90" y="372" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="58" font-weight="800" fill="#EAF2EE">before pasting into AI.</text>
-  <text x="90" y="448" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="30" fill="#8AA39B">PII, API keys, IBANs and CSV columns — masked locally</text>
-  <text x="90" y="492" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="30" fill="#8AA39B">in your browser, restored in one click.</text>
+  <text x="228" y="152" font-family="'Plus Jakarta Sans', Inter, ui-sans-serif, system-ui, sans-serif" font-size="54" font-weight="800" fill="#EAF2EE">MaskBridge</text>
+  <text x="90" y="300" font-family="'Plus Jakarta Sans', Inter, ui-sans-serif, system-ui, sans-serif" font-size="58" font-weight="800" fill="#EAF2EE">Mask sensitive data</text>
+  <text x="90" y="372" font-family="'Plus Jakarta Sans', Inter, ui-sans-serif, system-ui, sans-serif" font-size="58" font-weight="800" fill="#EAF2EE">before pasting into AI.</text>
+  <text x="90" y="448" font-family="'Plus Jakarta Sans', Inter, ui-sans-serif, system-ui, sans-serif" font-size="30" fill="#8AA39B">PII, API keys, IBANs and CSV columns — masked locally</text>
+  <text x="90" y="492" font-family="'Plus Jakarta Sans', Inter, ui-sans-serif, system-ui, sans-serif" font-size="30" fill="#8AA39B">in your browser, restored in one click.</text>
   <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="26" font-weight="700">
     <rect x="90" y="528" width="168" height="48" rx="10" fill="#173A34"/>
     <text x="114" y="561" fill="#BFE6DA">[EMAIL_1]</text>
     <rect x="278" y="528" width="188" height="48" rx="10" fill="#173A34"/>
-    <text x="302" y="561" fill="#A7F3D0">[SECRET_1]</text>
+    <text x="302" y="561" fill="#2FBF9B">[SECRET_1]</text>
     <rect x="486" y="528" width="168" height="48" rx="10" fill="#173A34"/>
     <text x="522" y="561" fill="#FDE68A">[IBAN_1]</text>
   </g>
 </svg>
-
-/* Brand System 2026-12-24: identical teal/mint tokens, UX polish */
-::selection{background:#CFF3E6;color:#0A5F53}
-:focus-visible{outline:2px solid #2FBF9B;outline-offset:2px}
-@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}

@@ -46,7 +46,7 @@ export function WorkspaceTabs({
       <div
         role="tablist"
         aria-label="Workspace mode"
-        className="grid grid-cols-1 gap-2 rounded-[14px] border border-line bg-surface p-1.5 shadow-xs sm:inline-grid sm:grid-cols-3"
+        className="grid grid-cols-1 gap-2 rounded-[28px] border border-line sm:rounded-full bg-surface p-1.5 shadow-[0_1px_2px_rgba(11,46,42,.05)] sm:inline-grid sm:grid-cols-3"
       >
         {tabs.map((tab) => {
           const Icon = tab.icon;
@@ -60,7 +60,7 @@ export function WorkspaceTabs({
               aria-selected={isSelected}
               aria-controls={`panel-${tab.id}`}
               onClick={() => onSelectTab(tab.id)}
-              className={`inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-[9px] px-4 py-2 text-sm font-semibold transition ${
+              className={`inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full px-4 py-2 text-sm font-semibold transition ${
                 isSelected
                   ? 'bg-brand text-white shadow-xs'
                   : 'text-ink-secondary hover:bg-surface-secondary hover:text-ink'

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <rect width="64" height="64" rx="16" fill="#0E7C6B" />
+  <rect width="64" height="64" rx="16" fill="#0B3D36" />
   <path
     d="M18 23.5C18 20.4624 20.4624 18 23.5 18H40.5C43.5376 18 46 20.4624 46 23.5V31C46 39.2843 39.732 46 32 46C24.268 46 18 39.2843 18 31V23.5Z"
     fill="#FFFFFF"
@@ -13,17 +13,12 @@
     stroke-width="2.75"
     stroke-linecap="round"
   />
-  <circle cx="26.5" cy="25" r="2.25" fill="#A7F3D0" />
-  <circle cx="37.5" cy="25" r="2.25" fill="#A7F3D0" />
+  <circle cx="26.5" cy="25" r="2.25" fill="#2FBF9B" />
+  <circle cx="37.5" cy="25" r="2.25" fill="#2FBF9B" />
   <path
     d="M27 36.5H37"
-    stroke="#A7F3D0"
+    stroke="#2FBF9B"
     stroke-width="2.75"
     stroke-linecap="round"
   />
 </svg>
-
-/* Brand System 2026-12-24: identical teal/mint tokens, UX polish */
-::selection{background:#CFF3E6;color:#0A5F53}
-:focus-visible{outline:2px solid #2FBF9B;outline-offset:2px}
-@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
